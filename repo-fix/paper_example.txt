@@ -1,0 +1,56 @@
+input: examples/paper_example.json  (20 states, alphabet abcdefgh)
+
+=== mode: paper ===
+states: 20 -> 16   (reachable: 20, blocks after phase A: 16, refinement rounds: 0, hash-bucket collisions: 0)
+merged groups: [[3, 5], [4, 9], [12, 14, 16]]
+minimal DFA:
+          a     b     c     d     e     f     g     h
+-> 0      1     0     0     0     2     0     0     0
+   1      1     3     0     0     2     0     0     0
+   2      1     0     0     0     2     4     0     0
+   3      3     3     5     3     6     3     3     3
+   4      7     4     4     4     4     4     8     4
+   5      3     3     5     9     6     3     3     3
+   6      3     3     5     3     6    10     3     3
+   7      7    10     4     4     4     4     8     4
+   8      7     4     4     4     4     4     8    11
+  *9      3     3     5     3     6     3     3     3
+   10    10    10    12    10    10    10    13    10
+  *11     7     4     4     4     4     4     8     4
+   12    10    10    12    14    10    10    13    10
+   13    10    10    12    10    10    10    13    15
+  *14    10    10    12    10    10    10    13    10
+  *15    10    10    12    10    10    10    13    10
+word 'abcd'       original=ACCEPT  minimal=ACCEPT  ok
+word 'efgh'       original=ACCEPT  minimal=ACCEPT  ok
+word 'abefghcd'   original=ACCEPT  minimal=ACCEPT  ok
+word 'ab'         original=reject  minimal=reject  ok
+word ''           original=reject  minimal=reject  ok
+
+=== mode: classic ===
+states: 20 -> 15   (reachable: 20, blocks after phase A: 5, refinement rounds: 2, hash-bucket collisions: 3)
+merged groups: [[3, 5], [4, 9], [12, 14, 16], [18, 19]]
+minimal DFA:
+          a     b     c     d     e     f     g     h
+-> 0      1     0     0     0     2     0     0     0
+   1      1     3     0     0     2     0     0     0
+   2      1     0     0     0     2     4     0     0
+   3      3     3     5     3     6     3     3     3
+   4      7     4     4     4     4     4     8     4
+   5      3     3     5     9     6     3     3     3
+   6      3     3     5     3     6    10     3     3
+   7      7    10     4     4     4     4     8     4
+   8      7     4     4     4     4     4     8    11
+  *9      3     3     5     3     6     3     3     3
+   10    10    10    12    10    10    10    13    10
+  *11     7     4     4     4     4     4     8     4
+   12    10    10    12    14    10    10    13    10
+   13    10    10    12    10    10    10    13    14
+  *14    10    10    12    10    10    10    13    10
+same language as the input DFA: True
+word 'abcd'       original=ACCEPT  minimal=ACCEPT  ok
+word 'efgh'       original=ACCEPT  minimal=ACCEPT  ok
+word 'abefghcd'   original=ACCEPT  minimal=ACCEPT  ok
+word 'ab'         original=reject  minimal=reject  ok
+word ''           original=reject  minimal=reject  ok
+

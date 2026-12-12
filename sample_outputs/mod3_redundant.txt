@@ -1,0 +1,36 @@
+input: examples/mod3_redundant.json  (6 states, alphabet a)
+
+=== mode: paper ===
+states: 6 -> 6   (reachable: 6, blocks after phase A: 6, refinement rounds: 0, hash-bucket collisions: 0)
+merged groups: none
+minimal DFA:
+        a
+->*0    1
+   1    2
+   2    3
+  *3    4
+   4    5
+   5    0
+word ''           original=ACCEPT  minimal=ACCEPT  ok
+word 'a'          original=reject  minimal=reject  ok
+word 'aaa'        original=ACCEPT  minimal=ACCEPT  ok
+word 'aaaa'       original=reject  minimal=reject  ok
+word 'aaaaaa'     original=ACCEPT  minimal=ACCEPT  ok
+word 'aaaaaaa'    original=reject  minimal=reject  ok
+
+=== mode: classic ===
+states: 6 -> 3   (reachable: 6, blocks after phase A: 3, refinement rounds: 0, hash-bucket collisions: 0)
+merged groups: [[0, 3], [1, 4], [2, 5]]
+minimal DFA:
+        a
+->*0    1
+   1    2
+   2    0
+same language as the input DFA: True
+word ''           original=ACCEPT  minimal=ACCEPT  ok
+word 'a'          original=reject  minimal=reject  ok
+word 'aaa'        original=ACCEPT  minimal=ACCEPT  ok
+word 'aaaa'       original=reject  minimal=reject  ok
+word 'aaaaaa'     original=ACCEPT  minimal=ACCEPT  ok
+word 'aaaaaaa'    original=reject  minimal=reject  ok
+

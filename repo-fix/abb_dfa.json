@@ -1,0 +1,40 @@
+{
+ "comment": "words over {a,b} that end with abb; A and C are equivalent",
+ "alphabet": [
+  "a",
+  "b"
+ ],
+ "states": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E"
+ ],
+ "start": "A",
+ "finals": [
+  "E"
+ ],
+ "transitions": {
+  "A": {
+   "a": "B",
+   "b": "C"
+  },
+  "B": {
+   "a": "B",
+   "b": "D"
+  },
+  "C": {
+   "a": "B",
+   "b": "C"
+  },
+  "D": {
+   "a": "B",
+   "b": "E"
+  },
+  "E": {
+   "a": "B",
+   "b": "C"
+  }
+ }
+}

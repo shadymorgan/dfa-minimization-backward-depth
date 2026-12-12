@@ -1,0 +1,31 @@
+input: examples/partial_dfa.json  (4 states, alphabet ab)
+
+=== mode: paper ===
+states: 4 -> 3   (reachable: 4, blocks after phase A: 3, refinement rounds: 0, hash-bucket collisions: 0)
+merged groups: [['s1', 's2']]
+minimal DFA:
+        a    b
+-> 0    1    1
+   1    2    -
+  *2    -    -
+word 'aa'         original=ACCEPT  minimal=ACCEPT  ok
+word 'ba'         original=ACCEPT  minimal=ACCEPT  ok
+word 'a'          original=reject  minimal=reject  ok
+word 'b'          original=reject  minimal=reject  ok
+word 'aaa'        original=reject  minimal=reject  ok
+
+=== mode: classic ===
+states: 4 -> 3   (reachable: 4, blocks after phase A: 3, refinement rounds: 0, hash-bucket collisions: 0)
+merged groups: [['s1', 's2']]
+minimal DFA:
+        a    b
+-> 0    1    1
+   1    2    -
+  *2    -    -
+same language as the input DFA: True
+word 'aa'         original=ACCEPT  minimal=ACCEPT  ok
+word 'ba'         original=ACCEPT  minimal=ACCEPT  ok
+word 'a'          original=reject  minimal=reject  ok
+word 'b'          original=reject  minimal=reject  ok
+word 'aaa'        original=reject  minimal=reject  ok
+

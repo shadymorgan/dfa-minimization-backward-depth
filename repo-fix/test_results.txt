@@ -1,0 +1,22 @@
+test_backward_depth_values (tests.test_minimization.TestPaperExample.test_backward_depth_values) ... ok
+test_classic_mode_merges_two_more_states (tests.test_minimization.TestPaperExample.test_classic_mode_merges_two_more_states) ... ok
+test_classic_result_has_same_language (tests.test_minimization.TestPaperExample.test_classic_result_has_same_language) ... ok
+test_paper_mode_reproduces_paper_result (tests.test_minimization.TestPaperExample.test_paper_mode_reproduces_paper_result) ... ok
+test_words (tests.test_minimization.TestPaperExample.test_words) ... ok
+test_random_dfas (tests.test_minimization.TestRandomAgainstReference.test_random_dfas) ... ok
+test_abb_dfa_5_to_4 (tests.test_minimization.TestSmallCases.test_abb_dfa_5_to_4) ... ok
+test_all_states_final (tests.test_minimization.TestSmallCases.test_all_states_final) ... ok
+test_already_minimal_dfa_is_unchanged (tests.test_minimization.TestSmallCases.test_already_minimal_dfa_is_unchanged) ... ok
+test_backward_depth_abb (tests.test_minimization.TestSmallCases.test_backward_depth_abb) ... ok
+test_cyclic_dfa_modes_differ (tests.test_minimization.TestSmallCases.test_cyclic_dfa_modes_differ) ... ok
+test_invalid_inputs (tests.test_minimization.TestSmallCases.test_invalid_inputs) ... ok
+test_no_final_state (tests.test_minimization.TestSmallCases.test_no_final_state) ... ok
+test_partial_dfa (tests.test_minimization.TestSmallCases.test_partial_dfa) ... ok
+test_single_state (tests.test_minimization.TestSmallCases.test_single_state) ... ok
+test_unreachable_states_are_removed (tests.test_minimization.TestSmallCases.test_unreachable_states_are_removed) ... ok
+test_xor_hash_is_deterministic (tests.test_minimization.TestSmallCases.test_xor_hash_is_deterministic) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.207s
+
+OK
