@@ -38,6 +38,8 @@ Each final block becomes one state of the minimal DFA.
 ## How to run
 
 Requires Python 3.8+. No external libraries (see `requirements.txt`).
+If `python` is not found on Windows, use `py` instead of `python`.
+
 
 ```bash
 # run the demo on an example (both modes)
