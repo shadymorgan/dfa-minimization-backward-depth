@@ -2,6 +2,8 @@
 
 **CS311: Introduction to Theoretical Computer Science: Individual Final Project (Phase 2)**
 Student: Shady Keroles, ID 24030138
+Course: CS311, Phase 2: Python implementation and GitHub submission.
+
 
 A Python implementation of the DFA minimization algorithm from the paper below.
 
