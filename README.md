@@ -123,6 +123,7 @@ More outputs are in `sample_outputs/`.
 * **300 random DFAs** (built with many equivalent states). For each one the result is compared with the Hopcroft-style reference in `reference.py`: the **partition into blocks is identical**, the minimal DFA accepts the same language (`equivalent()`), and 25 random words give the same answer.
 
 All tests pass (see `sample_outputs/test_results.txt`).
+Expected result: `Ran 17 tests ... OK`.
 
 ## Simplifications and differences from the paper
 
